@@ -6,6 +6,7 @@ namespace Ublaboo\DataGrid;
 
 use InvalidArgumentException;
 use Nette;
+use Nette\Application\Attributes\Persistent;
 use Nette\Application\IPresenter;
 use Nette\Application\Request;
 use Nette\Application\UI\Component;
@@ -122,20 +123,20 @@ class DataGrid extends Control
 
 	/**
 	 * @var int
-	 * @persistent
 	 */
+	#[Persistent]
 	public $page = 1;
 
 	/**
 	 * @var int|string|null
-	 * @persistent
 	 */
+	#[Persistent]
 	public $perPage = null;
 
 	/**
 	 * @var array
-	 * @persistent
 	 */
+	#[Persistent]
 	public $sort = [];
 
 	/**
@@ -160,8 +161,8 @@ class DataGrid extends Control
 
 	/**
 	 * @var array
-	 * @persistent
 	 */
+	#[Persistent]
 	public $filter = [];
 
 	/**
